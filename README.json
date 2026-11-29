@@ -1215,7 +1215,7 @@
                 "open_issues": 272,
                 "owner": "tkashkin",
                 "repo": "GameHub",
-                "stars": 2898,
+                "stars": 2900,
                 "topics": [
                   "elementary",
                   "elementary-apps",
@@ -1872,11 +1872,11 @@
                 "id": 154173536,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T01:41:58Z",
+                "last_commit": "2026-11-29T15:39:45Z",
                 "open_issues": 180,
                 "owner": "alainm23",
                 "repo": "planify",
-                "stars": 5823,
+                "stars": 5824,
                 "topics": [
                   "caldav",
                   "gtd",
@@ -1908,7 +1908,7 @@
                 "id": 115215556,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T15:03:21Z",
+                "last_commit": "2026-11-29T01:33:54Z",
                 "open_issues": 39,
                 "owner": "phase1geo",
                 "repo": "Minder",
@@ -2470,8 +2470,8 @@
                 "id": 98550935,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-24T21:04:57Z",
-                "open_issues": 48,
+                "last_commit": "2026-11-29T19:33:56Z",
+                "open_issues": 46,
                 "owner": "elementary",
                 "repo": "monitor",
                 "stars": 362,
@@ -3134,7 +3134,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:51:14.062Z",
+    "last_updated": "2026-11-29T21:14:43.034Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome applications, tools and shiny things for elementary OS ",
