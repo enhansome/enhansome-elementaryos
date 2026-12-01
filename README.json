@@ -21,7 +21,7 @@
                 "open_issues": 139,
                 "owner": "babluboy",
                 "repo": "bookworm",
-                "stars": 1388,
+                "stars": 1387,
                 "topics": [
                   "bookworm",
                   "ebook-reader",
@@ -274,13 +274,13 @@
               "repo_info": {
                 "archived": false,
                 "description": "Translator for Elementary OS",
-                "homepage": null,
+                "homepage": "https://projectcemetery.github.io/Translator/",
                 "id": 92586223,
                 "language": "Vala",
                 "license": null,
                 "last_commit": "2021-03-25T17:17:26Z",
                 "open_issues": 19,
-                "owner": "RapidFingers",
+                "owner": "projectcemetery",
                 "repo": "Translator",
                 "stars": 16,
                 "topics": [
@@ -1713,7 +1713,7 @@
                 "open_issues": 40,
                 "owner": "ryonakano",
                 "repo": "reco",
-                "stars": 134,
+                "stars": 135,
                 "topics": [
                   "audio-recorder",
                   "elementaryos",
@@ -1872,11 +1872,11 @@
                 "id": 154173536,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T15:39:45Z",
-                "open_issues": 180,
+                "last_commit": "2026-12-01T00:14:55Z",
+                "open_issues": 179,
                 "owner": "alainm23",
                 "repo": "planify",
-                "stars": 5824,
+                "stars": 5827,
                 "topics": [
                   "caldav",
                   "gtd",
@@ -1908,7 +1908,7 @@
                 "id": 115215556,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T01:33:54Z",
+                "last_commit": "2026-12-01T03:38:31Z",
                 "open_issues": 39,
                 "owner": "phase1geo",
                 "repo": "Minder",
@@ -2470,7 +2470,7 @@
                 "id": 98550935,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T19:33:56Z",
+                "last_commit": "2026-11-30T08:12:14Z",
                 "open_issues": 46,
                 "owner": "elementary",
                 "repo": "monitor",
@@ -3134,7 +3134,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:14:43.034Z",
+    "last_updated": "2026-12-01T03:45:27.628Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome applications, tools and shiny things for elementary OS ",
