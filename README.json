@@ -588,7 +588,7 @@
                 "open_issues": 67,
                 "owner": "ellie-commons",
                 "repo": "sequeler",
-                "stars": 844,
+                "stars": 846,
                 "topics": [
                   "appcenter",
                   "debian",
@@ -1215,7 +1215,7 @@
                 "open_issues": 272,
                 "owner": "tkashkin",
                 "repo": "GameHub",
-                "stars": 2900,
+                "stars": 2901,
                 "topics": [
                   "elementary",
                   "elementary-apps",
@@ -1713,7 +1713,7 @@
                 "open_issues": 40,
                 "owner": "ryonakano",
                 "repo": "reco",
-                "stars": 135,
+                "stars": 136,
                 "topics": [
                   "audio-recorder",
                   "elementaryos",
@@ -1872,11 +1872,11 @@
                 "id": 154173536,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T00:14:55Z",
-                "open_issues": 179,
+                "last_commit": "2026-12-02T01:34:19Z",
+                "open_issues": 176,
                 "owner": "alainm23",
                 "repo": "planify",
-                "stars": 5827,
+                "stars": 5832,
                 "topics": [
                   "caldav",
                   "gtd",
@@ -2057,7 +2057,7 @@
                 "language": "Vala",
                 "license": "GPL-3.0",
                 "last_commit": "2026-05-20T16:13:22Z",
-                "open_issues": 16,
+                "open_issues": 17,
                 "owner": "dahenson",
                 "repo": "agenda",
                 "stars": 103,
@@ -2470,7 +2470,7 @@
                 "id": 98550935,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T08:12:14Z",
+                "last_commit": "2026-12-01T21:14:45Z",
                 "open_issues": 46,
                 "owner": "elementary",
                 "repo": "monitor",
@@ -3134,7 +3134,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T03:45:27.628Z",
+    "last_updated": "2026-12-02T11:43:20.175Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome applications, tools and shiny things for elementary OS ",
